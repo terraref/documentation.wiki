@@ -1,2 +1,2 @@
-* [[Existing Data and Meta-data Standards]]
-* [[Existing Software Tools]]
+* [Existing Data and Meta-data Standards](https://github.com/terraref/documentation/blob/master/existing_data_standards.md)
+* [Existing Software Tools](https://github.com/terraref/documentation/blob/master/existing_software.md)
